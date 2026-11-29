@@ -1,0 +1,122 @@
+[
+ {
+  "jalan": "2026-11-29T21:47:13.812Z",
+  "ringkasan": {
+   "terjadwal": 16
+  },
+  "hasil": [
+   {
+    "key": "2026-11-30|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Eksperimen kata kerja jadi peta minda",
+    "status": "terjadwal",
+    "at": "2026-11-29T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|07:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 07:00 WIB · Lembar kerja murid pendidikan khusus jadi game escape room",
+    "status": "terjadwal",
+    "at": "2026-11-30T00:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|08:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 08:00 WIB · Cara saya bina game Teka Ejaan Harian dengan AI (thread)",
+    "status": "terjadwal",
+    "at": "2026-11-30T01:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|08:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 08:00 WIB · Kesalahan Kecil Saat Menidurkan Newborn yang Bikin Dia Gampang Kebangun (Dan cara memperbaikinya malam ini juga)",
+    "status": "terjadwal",
+    "at": "2026-11-30T01:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|11:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 11:00 WIB · Teka-teki silang kosakata Inggris kelar dalam 10 menit",
+    "status": "terjadwal",
+    "at": "2026-11-30T04:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Lembaran kerja jadi kuiz dalam sepuluh minit",
+    "status": "terjadwal",
+    "at": "2026-11-30T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00 WIB · Wargaaa, semangatin aku dong: hari ini 5 rumah bayi keliling Jember",
+    "status": "terjadwal",
+    "at": "2026-11-30T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|16:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 16:00 WIB · Carousel Instagram siap dalam 20 minit",
+    "status": "terjadwal",
+    "at": "2026-11-30T09:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|16:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 16:00 WIB · Baru aja selesai disusui, eh udah nangis lagi… normal gak sih, Bun?",
+    "status": "terjadwal",
+    "at": "2026-11-30T09:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Poster kelas Bahasa Inggris dengan ChatGPT",
+    "status": "terjadwal",
+    "at": "2026-11-30T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|18:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 18:00 WIB · Eksperimen escape room dari nota kelas",
+    "status": "terjadwal",
+    "at": "2026-11-30T11:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-11-30|20:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 20:00 WIB · Thread: gaji cikgu Malaysia vs Brunei, apa yang komen betulkan",
+    "status": "terjadwal",
+    "at": "2026-11-30T13:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-11-30|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-11-30T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-11-30|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-11-30T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-11-30|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-11-30T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-11-30|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-11-30T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]
