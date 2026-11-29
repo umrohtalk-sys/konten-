@@ -1,0 +1,122 @@
+[
+ {
+  "jalan": "2026-11-29T21:51:32.221Z",
+  "ringkasan": {
+   "terjadwal": 16
+  },
+  "hasil": [
+   {
+    "key": "2026-12-03|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · What-if #4: Macam mana bila semua pelajaran guna game?",
+    "status": "terjadwal",
+    "at": "2026-12-02T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Ubah lembar kerja jadi game ular tangga digital",
+    "status": "terjadwal",
+    "at": "2026-12-02T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Kedai Pantas dengan AI (thread)",
+    "status": "terjadwal",
+    "at": "2026-12-02T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00 WIB · Kesalahan Kecil Saat Menyendawakan Bayi yang Bikin Perutnya Kembung",
+    "status": "terjadwal",
+    "at": "2026-12-02T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Catatan visual ringkas untuk murid khusus",
+    "status": "terjadwal",
+    "at": "2026-12-03T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Carousel Instagram untuk ibu bapa tuisyen",
+    "status": "terjadwal",
+    "at": "2026-12-03T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00 WIB · Untuk Ibu Hamil yang Lagi Nggak Baik-Baik Saja 🤍",
+    "status": "terjadwal",
+    "at": "2026-12-03T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Filipina gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-03T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00 WIB · Newborn Dibedong Kencang Biar Kakinya Lurus: Mitos atau Fakta?",
+    "status": "terjadwal",
+    "at": "2026-12-03T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Formulir masukan murid yang rapi dengan Canva AI",
+    "status": "terjadwal",
+    "at": "2026-12-03T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Kuiz sejarah lumba jawab untuk cikgu penat",
+    "status": "terjadwal",
+    "at": "2026-12-03T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Ubah lembaran kerja lama jadi borang murid",
+    "status": "terjadwal",
+    "at": "2026-12-03T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-03|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-03T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-03|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-03T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-03|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-03T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-03|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-03T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

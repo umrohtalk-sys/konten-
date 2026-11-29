@@ -1,0 +1,122 @@
+[
+ {
+  "jalan": "2026-11-29T21:51:02.866Z",
+  "ringkasan": {
+   "terjadwal": 16
+  },
+  "hasil": [
+   {
+    "key": "2026-12-02|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Buku cerita bergambar siap 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-01T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Framework slide matematika pakai Gemini Canvas",
+    "status": "terjadwal",
+    "at": "2026-12-01T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Ubah nota sejarah jadi video animasi pendek",
+    "status": "terjadwal",
+    "at": "2026-12-01T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00 WIB · 7 Kesalahan Kecil Saat Memandikan Newborn (Padahal Niatnya Biar Bersih)",
+    "status": "terjadwal",
+    "at": "2026-12-01T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Game gaya Angry Birds untuk murid khusus",
+    "status": "terjadwal",
+    "at": "2026-12-02T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Peta minda sains dalam sepuluh minit dengan ChatGPT",
+    "status": "terjadwal",
+    "at": "2026-12-02T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00 WIB · Aku bidan yang resign dan milih homecare. Ini alasannya",
+    "status": "terjadwal",
+    "at": "2026-12-02T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Carousel Instagram dalam 15 minit",
+    "status": "terjadwal",
+    "at": "2026-12-02T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00 WIB · BIDAN Paling Sering Nemuin Kesalahan Ini Saat Kunjungan ke Rumah Newborn!",
+    "status": "terjadwal",
+    "at": "2026-12-02T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Website bimbel yang tidak generik",
+    "status": "terjadwal",
+    "at": "2026-12-02T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Slide pengajaran yang tak sesak",
+    "status": "terjadwal",
+    "at": "2026-12-02T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Baru nak duduk, telefon dah bunyi tiga kali",
+    "status": "terjadwal",
+    "at": "2026-12-02T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-02|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-02T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-02|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-02T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-02|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-02T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-02|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-02T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "jalan": "2026-11-29T21:50:33.633Z",
+  "ringkasan": {
+   "terjadwal": 16
+  },
+  "hasil": [
+   {
+    "key": "2026-12-01|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Eksperimen peta minda Sains dengan Canva AI",
+    "status": "terjadwal",
+    "at": "2026-11-30T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game ular tangga dari catatan kelas untuk guru baru",
+    "status": "terjadwal",
+    "at": "2026-11-30T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Lagu belajar menengah dengan Canva AI",
+    "status": "terjadwal",
+    "at": "2026-11-30T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00 WIB · Kesalahan Kecil Saat Memakaikan Baju Newborn yang Bikin Dia Kegerahan",
+    "status": "terjadwal",
+    "at": "2026-11-30T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Semester genap: mulai dengan semangat baru atau capek?",
+    "status": "terjadwal",
+    "at": "2026-12-01T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: perbezaan pendidikan malaysia vs brunei dan gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-01T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00 WIB · Siang tidur pulas, malam malah melek terus… normal gak sih, Bun?",
+    "status": "terjadwal",
+    "at": "2026-12-01T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: 8 dari 10 best university di Asean ada di Malaysia",
+    "status": "terjadwal",
+    "at": "2026-12-01T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00 WIB · Bayi Sering Kentut, Normal atau Tidak? (Jawaban Bidan Bikin Tenang)",
+    "status": "terjadwal",
+    "at": "2026-12-01T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Ubah lembar hafalan jadi lagu belajar",
+    "status": "terjadwal",
+    "at": "2026-12-01T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Thread: perbezaan pendidikan malaysia vs indonesia dan gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-01T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Poster kelas yang kemas dengan prompt betul",
+    "status": "terjadwal",
+    "at": "2026-12-01T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-01|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-01T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-01|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-01T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-01|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-01T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-01|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-01T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

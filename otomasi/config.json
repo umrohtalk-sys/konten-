@@ -5,7 +5,7 @@
     "@edugamelabs.id": { "accountId": "6afc6737fc43f81b789dc479", "aktif": true },
     "@auzanhasfi":     { "accountId": "6afc6588fc43f81b789dbef5", "aktif": true },
     "@auzan_hasfi":    { "accountId": "6afae687fc43f81b7897afd4", "aktif": true },
-    "@bidanvirdaa":    { "accountId": "6afc6815fc43f81b789dc731", "aktif": true }
+    "@bidanvirdaa":    { "accountId": "6afc6815fc43f81b789dc731", "aktif": false }
   },
   "whatsapp": {
     "accountId": "6b0b4556fc43f81b78e316ed",
