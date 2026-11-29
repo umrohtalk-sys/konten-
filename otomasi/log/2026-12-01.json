@@ -118,5 +118,97 @@
     "id": null
    }
   ]
+ },
+ {
+  "jalan": "2026-11-29T21:52:40.706Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-01|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Eksperimen peta minda Sains dengan Canva AI",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game ular tangga dari catatan kelas untuk guru baru",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Lagu belajar menengah dengan Canva AI",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Semester genap: mulai dengan semangat baru atau capek?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: perbezaan pendidikan malaysia vs brunei dan gaji cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-01|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: 8 dari 10 best university di Asean ada di Malaysia",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Ubah lembar hafalan jadi lagu belajar",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Thread: perbezaan pendidikan malaysia vs indonesia dan gaji cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-01|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Poster kelas yang kemas dengan prompt betul",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-01|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-01|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]

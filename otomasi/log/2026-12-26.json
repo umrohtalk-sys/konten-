@@ -1,0 +1,219 @@
+[
+ {
+  "jalan": "2026-11-29T22:01:59.595Z",
+  "ringkasan": {
+   "terjadwal": 12,
+   "lewati": 4
+  },
+  "hasil": [
+   {
+    "key": "2026-12-26|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game ular tangga digital tanpa coding",
+    "status": "terjadwal",
+    "at": "2026-12-25T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game matematika seperti Angry Birds",
+    "status": "terjadwal",
+    "at": "2026-12-25T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Clawd Letus Gelembung dengan AI (thread)",
+    "status": "terjadwal",
+    "at": "2026-12-25T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Website portofolio guru dalam satu sore",
+    "status": "terjadwal",
+    "at": "2026-12-26T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Tip AI untuk cikgu sains komputer yang penat",
+    "status": "terjadwal",
+    "at": "2026-12-26T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Kad imbas kosa kata siap 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-26T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Catatan bimbel jadi rencana pembelajaran",
+    "status": "terjadwal",
+    "at": "2026-12-26T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Lagu belajar untuk murid ingat lebih lama",
+    "status": "terjadwal",
+    "at": "2026-12-26T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Simulasi sains yang murid betul-betul main",
+    "status": "terjadwal",
+    "at": "2026-12-26T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-26|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-26T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-26|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-26T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-26|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-26T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-26|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "lewati",
+    "alasan": "teks sama sudah ada di jadwal Repliz"
+   }
+  ]
+ },
+ {
+  "jalan": "2026-11-29T22:04:39.135Z",
+  "ringkasan": {
+   "lewati": 14,
+   "terjadwal": 1
+  },
+  "hasil": [
+   {
+    "key": "2026-12-26|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game ular tangga digital tanpa coding",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game matematika seperti Angry Birds",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Clawd Letus Gelembung dengan AI (thread)",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Website portofolio guru dalam satu sore",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Tip AI untuk cikgu sains komputer yang penat",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Kad imbas kosa kata siap 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Catatan bimbel jadi rencana pembelajaran",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Lagu belajar untuk murid ingat lebih lama",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-26|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Simulasi sains yang murid betul-betul main",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-26|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-26|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-26|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-26T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

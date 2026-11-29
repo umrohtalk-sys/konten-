@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T22:02:49.788Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-28|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game teka gambar latihan pasukan dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-27T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Framework prompt game ular tangga untuk guru SMP dan SMA",
+    "status": "terjadwal",
+    "at": "2026-12-27T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Eksperimen latihan ejaan interaktif dengan Claude",
+    "status": "terjadwal",
+    "at": "2026-12-27T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-28|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Dari dua jam ke 10 menit untuk jadwal kelas",
+    "status": "terjadwal",
+    "at": "2026-12-28T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: penat cikgu bukan malas",
+    "status": "terjadwal",
+    "at": "2026-12-28T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-28|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Laporan prestasi murid jadi lebih ringkas",
+    "status": "terjadwal",
+    "at": "2026-12-28T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-28|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Modul latihan soal tanpa menulis dari nol",
+    "status": "terjadwal",
+    "at": "2026-12-28T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Framework game kuiz untuk sekolah rendah",
+    "status": "terjadwal",
+    "at": "2026-12-28T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-28|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Thread: Malaysia vs Thailand gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-28T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-28|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-28T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-28|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-28T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-28|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-28T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-28|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-28T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

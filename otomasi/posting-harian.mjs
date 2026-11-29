@@ -71,12 +71,14 @@ async function jadwalAda() {
   }
   return ada;
 }
-const sidik = (accountId, teks) => accountId + '|' + (teks || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+// akun + tanggal WIB + teks: pembuka yang sama di hari berbeda (mis. bubble 2 WA) bukan dobel
+const tglWIB = (iso) => (iso ? new Date(Date.parse(iso) + 7 * 3600e3).toISOString().slice(0, 10) : '');
+const sidik = (accountId, teks, at) => accountId + '|' + tglWIB(at) + '|' + (teks || '').replace(/\s+/g, ' ').trim().slice(0, 300);
 
 const hasil = [];
 async function kirim({ key, label, body }) {
   if (ST[key]) { hasil.push({ key, label, status: 'lewati', alasan: 'sudah tercatat di status.json' }); return; }
-  if (SUDAH.has(sidik(body.accountId, body.description))) {
+  if (SUDAH.has(sidik(body.accountId, body.description, body.scheduleAt))) {
     ST[key] = { at: body.scheduleAt, oleh: 'cloud', catatan: 'sudah ada di Repliz' };
     hasil.push({ key, label, status: 'lewati', alasan: 'teks sama sudah ada di jadwal Repliz' }); return;
   }
@@ -94,7 +96,7 @@ async function kirim({ key, label, body }) {
   await tidur(1500);
 }
 
-const SUDAH = new Set((await jadwalAda()).map((s) => sidik(s.accountId || s.account?._id || s.acc, s.description)));
+const SUDAH = new Set((await jadwalAda()).map((s) => sidik(s.accountId || s.account?._id || s.acc, s.description, s.scheduleAt)));
 
 // ---------- Threads: 3 per akun ----------
 if (!HANYA || HANYA === 'threads') {

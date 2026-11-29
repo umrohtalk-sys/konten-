@@ -1,0 +1,219 @@
+[
+ {
+  "jalan": "2026-11-29T21:59:32.095Z",
+  "ringkasan": {
+   "terjadwal": 12,
+   "lewati": 4
+  },
+  "hasil": [
+   {
+    "key": "2026-12-20|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game kuiz haiwan siap dalam lima minit",
+    "status": "terjadwal",
+    "at": "2026-12-19T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Enam shortcut slide untuk guru IPA",
+    "status": "terjadwal",
+    "at": "2026-12-19T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Istilah kerja jadi game teka gambar",
+    "status": "terjadwal",
+    "at": "2026-12-19T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Buku cerita visual untuk murid pendidikan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-20T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Kenapa cikgu selalu jadi tempat mengadu?",
+    "status": "terjadwal",
+    "at": "2026-12-20T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Teka silang kata dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-20T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Game matematika seperti Angry Birds tanpa mulai dari nol",
+    "status": "terjadwal",
+    "at": "2026-12-20T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Game matematik Angry Birds dari bahan notebook",
+    "status": "terjadwal",
+    "at": "2026-12-20T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game sejarah tanpa coding untuk kelas",
+    "status": "terjadwal",
+    "at": "2026-12-20T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-20|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-20T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-20|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "lewati",
+    "alasan": "teks sama sudah ada di jadwal Repliz"
+   },
+   {
+    "key": "wa|2026-12-20|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-20T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-20|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-20T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ },
+ {
+  "jalan": "2026-11-29T22:04:25.231Z",
+  "ringkasan": {
+   "lewati": 14,
+   "terjadwal": 1
+  },
+  "hasil": [
+   {
+    "key": "2026-12-20|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game kuiz haiwan siap dalam lima minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Enam shortcut slide untuk guru IPA",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Istilah kerja jadi game teka gambar",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Buku cerita visual untuk murid pendidikan khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Kenapa cikgu selalu jadi tempat mengadu?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Teka silang kata dalam 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Game matematika seperti Angry Birds tanpa mulai dari nol",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Game matematik Angry Birds dari bahan notebook",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-20|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game sejarah tanpa coding untuk kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-20|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-20|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-20T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-20|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
+ }
+]

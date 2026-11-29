@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T22:00:46.918Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-23|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Latihan ejaan interaktif guna Gemini",
+    "status": "terjadwal",
+    "at": "2026-12-22T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Lagu belajar peribahasa dan ejaan",
+    "status": "terjadwal",
+    "at": "2026-12-22T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Susun Syiling dengan AI (thread)",
+    "status": "terjadwal",
+    "at": "2026-12-22T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-23|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Kenapa slide AI selalu terlalu panjang",
+    "status": "terjadwal",
+    "at": "2026-12-23T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Game escape room bahasa Inggeris untuk kelas",
+    "status": "terjadwal",
+    "at": "2026-12-23T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-23|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Arab Saudi gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-23T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-23|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Pulang sekolah, chat wali murid masih masuk",
+    "status": "terjadwal",
+    "at": "2026-12-23T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Modul tubi Bahasa Melayu dengan Gemini",
+    "status": "terjadwal",
+    "at": "2026-12-23T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-23|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Portfolio cikgu siap dalam 20 minit",
+    "status": "terjadwal",
+    "at": "2026-12-23T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-23|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-23T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-23|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-23T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-23|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-23T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-23|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-23T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

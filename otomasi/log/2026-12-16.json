@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:57:54.429Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-16|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game escape room dengan Gemini tanpa coding",
+    "status": "terjadwal",
+    "at": "2026-12-15T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Ubah catatan kuliah jadi game tebak gambar",
+    "status": "terjadwal",
+    "at": "2026-12-15T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Poster kelas Bahasa Melayu dalam beberapa minit",
+    "status": "terjadwal",
+    "at": "2026-12-15T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-16|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Flashcard kosakata untuk PAUD/TK",
+    "status": "terjadwal",
+    "at": "2026-12-16T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Portfolio cikgu PK dalam satu petang",
+    "status": "terjadwal",
+    "at": "2026-12-16T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-16|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Peta minda kuliah dalam 20 minit",
+    "status": "terjadwal",
+    "at": "2026-12-16T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-16|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Peta pikiran guru baru yang tidak berantakan",
+    "status": "terjadwal",
+    "at": "2026-12-16T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Mentoring 1-on-1: apa yang akan anda dapat",
+    "status": "terjadwal",
+    "at": "2026-12-16T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-16|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Thread: surat posting sampai, anda di mana?",
+    "status": "terjadwal",
+    "at": "2026-12-16T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-16|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-16T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-16|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-16T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-16|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-16T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-16|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-16T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

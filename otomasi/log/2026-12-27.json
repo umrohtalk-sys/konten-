@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T22:02:24.735Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-27|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Kad imbas dari nota kuliah dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-26T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Framework prompt jadwal aktivitas kelas informatika",
+    "status": "terjadwal",
+    "at": "2026-12-26T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Latihan pejabat jadi game dengan NotebookLM",
+    "status": "terjadwal",
+    "at": "2026-12-26T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-27|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Guru pindah sekolah: apa yang perlu disiapkan",
+    "status": "terjadwal",
+    "at": "2026-12-27T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: Nak jadi cikgu? Ikut dulu perjalanan Cikgu Aina",
+    "status": "terjadwal",
+    "at": "2026-12-27T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-27|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: 7 perkara cikgu Malaysia dapat yang orang tak nampak",
+    "status": "terjadwal",
+    "at": "2026-12-27T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-27|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Lagu belajar untuk anak di rumah",
+    "status": "terjadwal",
+    "at": "2026-12-27T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Carousel IG dengan Canva AI: prompt siap tampal",
+    "status": "terjadwal",
+    "at": "2026-12-27T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-27|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Latihan ejaan interaktif siap dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-27T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-27|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-27T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-27|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-27T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-27|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-27T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-27|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-27T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

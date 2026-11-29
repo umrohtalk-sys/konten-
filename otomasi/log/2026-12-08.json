@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:54:37.382Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-08|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · What-if #17: Apa jadi kalau papan hitam diganti skrin sentuh?",
+    "status": "terjadwal",
+    "at": "2026-12-07T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen escape room dari soal ujian lama",
+    "status": "terjadwal",
+    "at": "2026-12-07T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Menara Si Bulat dengan AI (thread)",
+    "status": "terjadwal",
+    "at": "2026-12-07T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-08|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Catatan aplikasi belajar dari dua hari jadi 20 menit",
+    "status": "terjadwal",
+    "at": "2026-12-08T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Laporan prestasi murid tanpa taip manual",
+    "status": "terjadwal",
+    "at": "2026-12-08T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-08|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Papan ular tangga digital siap dalam 15 minit",
+    "status": "terjadwal",
+    "at": "2026-12-08T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-08|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Game penemuan sains untuk guru IPA",
+    "status": "terjadwal",
+    "at": "2026-12-08T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Malaysia vs Singapura: beban masa, bukan sekadar gaji",
+    "status": "terjadwal",
+    "at": "2026-12-08T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-08|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Portfolio website cikgu dari bahan kelas",
+    "status": "terjadwal",
+    "at": "2026-12-08T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-08|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-08T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-08|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-08T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-08|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-08T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-08|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-08T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

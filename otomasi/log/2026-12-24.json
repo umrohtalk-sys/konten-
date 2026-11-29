@@ -1,0 +1,213 @@
+[
+ {
+  "jalan": "2026-11-29T22:01:10.563Z",
+  "ringkasan": {
+   "lewati": 4,
+   "terjadwal": 12
+  },
+  "hasil": [
+   {
+    "key": "2026-12-24|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Simulasi sains siap dalam 10 minit",
+    "status": "lewati",
+    "alasan": "teks sama sudah ada di jadwal Repliz"
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Soal algoritma jadi game escape room",
+    "status": "terjadwal",
+    "at": "2026-12-23T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Nota grammar Inggeris dalam satu halaman",
+    "status": "terjadwal",
+    "at": "2026-12-23T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Animasi kelas siap pakai dengan Claude Artifacts",
+    "status": "terjadwal",
+    "at": "2026-12-24T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Soalan paling pelik minggu ni dari murid",
+    "status": "terjadwal",
+    "at": "2026-12-24T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · RPH prasekolah dalam dua puluh minit dengan Claude",
+    "status": "terjadwal",
+    "at": "2026-12-24T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Simulasi sains untuk guru baru",
+    "status": "terjadwal",
+    "at": "2026-12-24T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Tugasan video universiti yang tak sempat",
+    "status": "terjadwal",
+    "at": "2026-12-24T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · What-if #19: Apa jadi kalau semua soalan ujian boleh dijawab AI?",
+    "status": "terjadwal",
+    "at": "2026-12-24T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-24|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-24T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-24|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-24T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-24|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-24T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-24|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-24T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ },
+ {
+  "jalan": "2026-11-29T22:04:34.516Z",
+  "ringkasan": {
+   "terjadwal": 1,
+   "lewati": 13
+  },
+  "hasil": [
+   {
+    "key": "2026-12-24|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Simulasi sains siap dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-23T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Soal algoritma jadi game escape room",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Nota grammar Inggeris dalam satu halaman",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Animasi kelas siap pakai dengan Claude Artifacts",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Soalan paling pelik minggu ni dari murid",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · RPH prasekolah dalam dua puluh minit dengan Claude",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Simulasi sains untuk guru baru",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Tugasan video universiti yang tak sempat",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-24|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · What-if #19: Apa jadi kalau semua soalan ujian boleh dijawab AI?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-24|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-24|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
+ }
+]

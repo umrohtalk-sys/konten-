@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:54:12.888Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-07|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · App belajar di telefon dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-06T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game ular tangga digital untuk guru bahasa Inggris",
+    "status": "terjadwal",
+    "at": "2026-12-06T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Eksperimen RPH guna Claude: apa yang jadi",
+    "status": "terjadwal",
+    "at": "2026-12-06T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-07|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Slide pengajaran yang lebih rapi untuk pendidikan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-07T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Sertifikasi vs kenaikan pangkat: Indonesia dan Malaysia",
+    "status": "terjadwal",
+    "at": "2026-12-07T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-07|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Finland jam mengajar",
+    "status": "terjadwal",
+    "at": "2026-12-07T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-07|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Slaid PJOK interaktif dengan Claude Artifacts",
+    "status": "terjadwal",
+    "at": "2026-12-07T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Komik sains dengan Canva AI untuk cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-07T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-07|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Berhenti minta Gemini buatkan lagu",
+    "status": "terjadwal",
+    "at": "2026-12-07T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-07|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-07T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-07|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-07T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-07|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-07T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-07|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-07T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

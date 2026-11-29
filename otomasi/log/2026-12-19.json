@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:59:08.903Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-19|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game matematik Angry Birds dengan ChatGPT",
+    "status": "terjadwal",
+    "at": "2026-12-18T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Catatan bimbel jadi poster kelas",
+    "status": "terjadwal",
+    "at": "2026-12-18T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Lembaran kerja lama jadi carousel Instagram",
+    "status": "terjadwal",
+    "at": "2026-12-18T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-19|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Game kuis beregu dengan Claude",
+    "status": "terjadwal",
+    "at": "2026-12-19T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Cuti sekolah cikgu: betul ke banyak?",
+    "status": "terjadwal",
+    "at": "2026-12-19T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-19|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs UK gaji cikgu England",
+    "status": "terjadwal",
+    "at": "2026-12-19T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-19|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Latihan ejaan interaktif khusus guru SD",
+    "status": "terjadwal",
+    "at": "2026-12-19T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Website portfolio cikgu prasekolah dengan Gemini Canvas",
+    "status": "terjadwal",
+    "at": "2026-12-19T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-19|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Latihan ejaan interaktif dengan Gemini Canvas",
+    "status": "terjadwal",
+    "at": "2026-12-19T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-19|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-19T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-19|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-19T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-19|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-19T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-19|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-19T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

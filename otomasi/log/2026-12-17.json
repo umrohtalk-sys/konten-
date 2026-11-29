@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:58:19.271Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-17|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game teka gambar kosa kata dalam 5 minit",
+    "status": "terjadwal",
+    "at": "2026-12-16T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen website portofolio guru PJOK dengan Claude",
+    "status": "terjadwal",
+    "at": "2026-12-16T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · RPH lama jadi lebih kemas, ini apa jadi",
+    "status": "terjadwal",
+    "at": "2026-12-16T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-17|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Berhenti minta game escape room tanpa informasi",
+    "status": "terjadwal",
+    "at": "2026-12-17T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Cikgu juga murid, setiap tahun ada ilmu baru",
+    "status": "terjadwal",
+    "at": "2026-12-17T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-17|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Korea Selatan gaji permulaan",
+    "status": "terjadwal",
+    "at": "2026-12-17T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-17|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Simulasi sains untuk murid pendidikan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-17T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Teka silang kata Bahasa Inggeris dari senarai",
+    "status": "terjadwal",
+    "at": "2026-12-17T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-17|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · App belajar di telefon dalam 10 minit tanpa coding",
+    "status": "terjadwal",
+    "at": "2026-12-17T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-17|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-17T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-17|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-17T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-17|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-17T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-17|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-17T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

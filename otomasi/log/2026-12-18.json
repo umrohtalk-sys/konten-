@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:58:44.105Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-18|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · What-if #13: Apa jadi kalau setiap murid ada tutor AI peribadi?",
+    "status": "terjadwal",
+    "at": "2026-12-17T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Prosedur kerja jadi komik edukasi",
+    "status": "terjadwal",
+    "at": "2026-12-17T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · What-if #12: Apa jadi kalau buku teks boleh bercakap sendiri?",
+    "status": "terjadwal",
+    "at": "2026-12-17T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-18|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Modul ajar sepuluh menit malam-malam",
+    "status": "terjadwal",
+    "at": "2026-12-18T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Borang maklum balas kelas dalam pelayar",
+    "status": "terjadwal",
+    "at": "2026-12-18T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-18|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Dulu 3 jam, sekarang 15 minit modul latihan",
+    "status": "terjadwal",
+    "at": "2026-12-18T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-18|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Papan tulis masih ada, cara murid belajar sudah berubah",
+    "status": "terjadwal",
+    "at": "2026-12-18T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · App belajar di telefon untuk cikgu sains",
+    "status": "terjadwal",
+    "at": "2026-12-18T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-18|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Lembaran kerja jangan jadi kertas saja",
+    "status": "terjadwal",
+    "at": "2026-12-18T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-18|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-18T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-18|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-18T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-18|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-18T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-18|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-18T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

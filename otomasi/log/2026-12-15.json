@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:57:29.620Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-15|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Poster kelas ceria dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-14T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Soal TPQ jadi game kuis kelas",
+    "status": "terjadwal",
+    "at": "2026-12-14T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Framework slaid tutorial untuk content creator",
+    "status": "terjadwal",
+    "at": "2026-12-14T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-15|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Kenapa modul ajar buatan AI hambar untuk pendidikan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-15T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Sistem penilaian murid: Malaysia vs Indonesia",
+    "status": "terjadwal",
+    "at": "2026-12-15T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-15|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Australia gaji cikgu ikut negeri",
+    "status": "terjadwal",
+    "at": "2026-12-15T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-15|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Lembar kerja jadi game untuk SD",
+    "status": "terjadwal",
+    "at": "2026-12-15T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Nota panjang jadi peta minda dengan Claude",
+    "status": "terjadwal",
+    "at": "2026-12-15T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-15|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Teka silang kata Bahasa Inggeris yang tak meleset",
+    "status": "terjadwal",
+    "at": "2026-12-15T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-15|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-15T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-15|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-15T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-15|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-15T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-15|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-15T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

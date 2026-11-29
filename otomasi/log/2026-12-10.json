@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:55:26.360Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-10|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game kuiz kelas dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-09T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen teka-teki silang jadi game",
+    "status": "terjadwal",
+    "at": "2026-12-09T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Lembaran kerja jadi RPH dalam Canva AI",
+    "status": "terjadwal",
+    "at": "2026-12-09T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Dua tip AI untuk bahan murid berkebutuhan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-10T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Kenapa cikgu cepat penat",
+    "status": "terjadwal",
+    "at": "2026-12-10T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Soalan Angry Birds untuk kelas KAFA",
+    "status": "terjadwal",
+    "at": "2026-12-10T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Escape room untuk guru pendidikan khusus",
+    "status": "terjadwal",
+    "at": "2026-12-10T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Game escape room untuk anak di rumah",
+    "status": "terjadwal",
+    "at": "2026-12-10T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game kuiz kelas siap dalam 10 minit",
+    "status": "terjadwal",
+    "at": "2026-12-10T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-10|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-10T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-10|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-10T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-10|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-10T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-10|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-10T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]

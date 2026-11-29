@@ -1,0 +1,219 @@
+[
+ {
+  "jalan": "2026-11-29T22:03:13.491Z",
+  "ringkasan": {
+   "terjadwal": 12,
+   "lewati": 4
+  },
+  "hasil": [
+   {
+    "key": "2026-12-29|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Framework borang maklum balas sains komputer",
+    "status": "terjadwal",
+    "at": "2026-12-28T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen game tebak gambar istilah perangkat lunak",
+    "status": "terjadwal",
+    "at": "2026-12-28T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Laporan prestasi murid dari soalan lama",
+    "status": "terjadwal",
+    "at": "2026-12-28T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Framework simulasi IPA dengan Gemini Canvas",
+    "status": "terjadwal",
+    "at": "2026-12-29T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: Malaysia vs China gaji cikgu",
+    "status": "terjadwal",
+    "at": "2026-12-29T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · What-if #14: Apa jadi kalau murid mengajar cikgu setiap Jumaat?",
+    "status": "terjadwal",
+    "at": "2026-12-29T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Framework teka-teki silang untuk guru sejarah",
+    "status": "terjadwal",
+    "at": "2026-12-29T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Ringkaskan nota jadi kad ringkas untuk murid",
+    "status": "terjadwal",
+    "at": "2026-12-29T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game kuiz sains dalam satu sesi Gemini",
+    "status": "terjadwal",
+    "at": "2026-12-29T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-29|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-29T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-29|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "lewati",
+    "alasan": "teks sama sudah ada di jadwal Repliz"
+   },
+   {
+    "key": "wa|2026-12-29|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-29T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-29|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-29T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ },
+ {
+  "jalan": "2026-11-29T22:04:43.832Z",
+  "ringkasan": {
+   "lewati": 14,
+   "terjadwal": 1
+  },
+  "hasil": [
+   {
+    "key": "2026-12-29|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Framework borang maklum balas sains komputer",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen game tebak gambar istilah perangkat lunak",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Laporan prestasi murid dari soalan lama",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Framework simulasi IPA dengan Gemini Canvas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: Malaysia vs China gaji cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · What-if #14: Apa jadi kalau murid mengajar cikgu setiap Jumaat?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Framework teka-teki silang untuk guru sejarah",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Ringkaskan nota jadi kad ringkas untuk murid",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-29|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game kuiz sains dalam satu sesi Gemini",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-29|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-29|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-29T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-29|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
+ }
+]

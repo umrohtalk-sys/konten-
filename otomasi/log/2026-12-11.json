@@ -1,0 +1,120 @@
+[
+ {
+  "jalan": "2026-11-29T21:55:50.871Z",
+  "ringkasan": {
+   "terjadwal": 13,
+   "lewati": 3
+  },
+  "hasil": [
+   {
+    "key": "2026-12-11|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · RPH siap dalam 10 minit guna ChatGPT",
+    "status": "terjadwal",
+    "at": "2026-12-10T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Khusus guru PJOK: app belajar di HP",
+    "status": "terjadwal",
+    "at": "2026-12-10T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Game teka gambar untuk murid darjah 1 hingga 3",
+    "status": "terjadwal",
+    "at": "2026-12-10T23:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Kenapa video AI berantakan, ini penyebabnya",
+    "status": "terjadwal",
+    "at": "2026-12-11T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · What-if #9: Apa jadi kalau murid boleh pilih cikgu sendiri?",
+    "status": "terjadwal",
+    "at": "2026-12-11T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Jepun saiz kelas",
+    "status": "terjadwal",
+    "at": "2026-12-11T05:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Kartu belajar kosakata dalam lima menit",
+    "status": "terjadwal",
+    "at": "2026-12-11T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Soalan lama jadi slaid pengajaran",
+    "status": "terjadwal",
+    "at": "2026-12-11T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Simulasi sains darjah 5 dari nota sendiri",
+    "status": "terjadwal",
+    "at": "2026-12-11T10:00:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-11|ms|1",
+    "label": "WA Edugame labs 🇲🇾 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-11T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-11|ms|2",
+    "label": "WA Edugame labs 🇲🇾 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-11T12:31:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-11|id|1",
+    "label": "WA Edugame labs id 🇲🇨 bubble 1",
+    "status": "terjadwal",
+    "at": "2026-12-11T12:30:00.000Z",
+    "id": null
+   },
+   {
+    "key": "wa|2026-12-11|id|2",
+    "label": "WA Edugame labs id 🇲🇨 bubble 2",
+    "status": "terjadwal",
+    "at": "2026-12-11T12:31:00.000Z",
+    "id": null
+   }
+  ]
+ }
+]
