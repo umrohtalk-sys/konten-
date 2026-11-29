@@ -1,0 +1,14 @@
+# Situs statis: tidak ada build. Setiap push ke main (status posting dari Claude Code Cloud) otomatis terbit ulang.
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"

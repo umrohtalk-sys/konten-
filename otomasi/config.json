@@ -1,0 +1,19 @@
+{
+  "_catatan": "Ubah 'aktif' jadi false untuk menghentikan satu akun/grup. Jam di jadwal.json = WIB (UTC+7). ID akun dari Repliz.",
+  "repliz_api": "https://api.repliz.com/public",
+  "threads": {
+    "@edugamelabs.id": { "accountId": "6afc6737fc43f81b789dc479", "aktif": true },
+    "@auzanhasfi":     { "accountId": "6afc6588fc43f81b789dbef5", "aktif": true },
+    "@auzan_hasfi":    { "accountId": "6afae687fc43f81b7897afd4", "aktif": true },
+    "@bidanvirdaa":    { "accountId": "6afc6815fc43f81b789dc731", "aktif": true }
+  },
+  "whatsapp": {
+    "accountId": "6b0b4556fc43f81b78e316ed",
+    "grup": {
+      "ms": { "id": "120363429920546325@g.us", "nama": "Edugame labs 🇲🇾", "jamUTC": "12:30", "aktif": true },
+      "id": { "id": "120363411282580589@g.us", "nama": "Edugame labs id 🇲🇨", "jamUTC": "12:30", "aktif": true }
+    },
+    "jedaBubbleMenit": 1
+  },
+  "manual": ["instagram", "video"]
+}
