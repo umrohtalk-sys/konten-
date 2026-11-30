@@ -302,5 +302,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-11-30T05:25:48.640Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-11-30|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Eksperimen kata kerja jadi peta minda",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Lembar kerja murid pendidikan khusus jadi game escape room",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Teka Ejaan Harian dengan AI (thread)",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Teka-teki silang kosakata Inggris kelar dalam 10 menit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Lembaran kerja jadi kuiz dalam sepuluh minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-11-30|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Carousel Instagram siap dalam 20 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-11-30|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Poster kelas Bahasa Inggris dengan ChatGPT",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Eksperimen escape room dari nota kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-11-30|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Thread: gaji cikgu Malaysia vs Brunei, apa yang komen betulkan",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-11-30|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-11-30|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
