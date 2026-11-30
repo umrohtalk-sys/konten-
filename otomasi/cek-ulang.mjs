@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Cek ulang posting yang GAGAL di Repliz (status "error") lalu jadwalkan ulang 5 menit dari sekarang.
-// Hanya menyentuh post yang isinya berasal dari site/data/jadwal.json (Threads + WA). Post lain di Repliz
-// (mis. template harian @bidanvirdaa 06:19) tidak disentuh.
+// Menyentuh post dari site/data/jadwal.json, plus post lain di akun Threads yang aktif di config.json dan WA
+// sejak awal periode (termasuk yang diedit di Repliz). Akun nonaktif (mis. template @bidanvirdaa 06:19) tidak disentuh.
 //
 // Pakai:
 //   node otomasi/cek-ulang.mjs --uji     lihat saja, tidak mengubah apa pun
@@ -50,7 +50,14 @@ for (let p = 1; p <= 50; p++) {
   semua.push(...(r.data?.docs || []));
   if (!r.data?.hasNextPage) break;
 }
-const gagal = semua.filter((s) => s.status === 'error' && milik.has(norm(s.description)));
+// akun yang diurus: Threads yang aktif di config + WA. Post yang isinya diedit di Repliz atau ditambah manual
+// di akun-akun ini juga ikut diulang. Akun nonaktif (mis. @bidanvirdaa, template 06:19) tidak disentuh.
+const akunKita = new Map(Object.entries(CFG.threads).filter(([, a]) => a.aktif).map(([n, a]) => [a.accountId, n]));
+akunKita.set(CFG.whatsapp.accountId, 'WA');
+const mulai = new Date(Date.parse(`${J.periode[0]}T00:00:00+07:00`)).toISOString();
+const urus = (s) => milik.has(norm(s.description)) || (akunKita.has(s.accountId) && s.scheduleAt >= mulai);
+for (const s of semua) if (!milik.has(norm(s.description)) && urus(s)) milik.set(norm(s.description), `${s.scheduleAt.slice(0, 16)}Z ${akunKita.get(s.accountId)} (diedit/manual) · ${norm(s.description).slice(0, 50)}`);
+const gagal = semua.filter((s) => s.status === 'error' && urus(s));
 // lewati yang sudah punya pengganti (teks + akun sama, masih pending/success)
 const aman = new Set(semua.filter((s) => s.status !== 'error').map((s) => s.accountId + '|' + norm(s.description)));
 
