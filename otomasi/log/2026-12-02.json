@@ -302,5 +302,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-01T23:26:46.525Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-02|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Buku cerita bergambar siap 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Framework slide matematika pakai Gemini Canvas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Ubah nota sejarah jadi video animasi pendek",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Game gaya Angry Birds untuk murid khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Peta minda sains dalam sepuluh minit dengan ChatGPT",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-02|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Carousel Instagram dalam 15 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Website bimbel yang tidak generik",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Slide pengajaran yang tak sesak",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-02|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Baru nak duduk, telefon dah bunyi tiga kali",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-02|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-02|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
