@@ -1,0 +1,20 @@
+[
+ {
+  "jalan": "2026-12-01T10:26:28.614Z",
+  "ringkasan": {
+   "dijadwal-ulang": 2
+  },
+  "hasil": [
+   {
+    "label": "2026-12-01T10:05Z WA (diedit/manual) · Idea kelas jadi app, tanpa koding. Prompt Generato",
+    "status": "dijadwal-ulang",
+    "at": "2026-12-01T10:31:24.000Z"
+   },
+   {
+    "label": "2026-12-01T10:06Z WA (diedit/manual) · Topik pelajaran jadi game, 35 templat. Prompt Gene",
+    "status": "dijadwal-ulang",
+    "at": "2026-12-01T10:33:26.000Z"
+   }
+  ]
+ }
+]
