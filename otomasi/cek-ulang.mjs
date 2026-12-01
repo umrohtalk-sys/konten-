@@ -69,6 +69,10 @@ for (const s of gagal) {
     if (!UJI) await rz('DELETE', `schedule/${s._id}`);
     hasil.push({ label, status: 'sudah-ada-pengganti' }); continue;
   }
+  // WA tanpa tujuan (channel/grup kosong) tidak akan pernah berhasil walau diulang: laporkan saja
+  if (s.accountId === CFG.whatsapp.accountId && !s.additionalInfo?.channel?.id) {
+    hasil.push({ label, status: 'perlu-perbaikan', alasan: 'WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi' }); continue;
+  }
   const at = new Date(Date.now() + (5 + 2 * urut++) * 60e3).toISOString().replace(/\.\d+Z$/, '.000Z');
   if (UJI) { hasil.push({ label, status: 'akan-diulang', at }); continue; }
   const body = {
