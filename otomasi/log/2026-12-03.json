@@ -394,5 +394,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-03T10:25:55.868Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-03|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · What-if #4: Macam mana bila semua pelajaran guna game?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Ubah lembar kerja jadi game ular tangga digital",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Kedai Pantas dengan AI (thread)",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Catatan visual ringkas untuk murid khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Carousel Instagram untuk ibu bapa tuisyen",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-03|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Filipina gaji cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Formulir masukan murid yang rapi dengan Canva AI",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Kuiz sejarah lumba jawab untuk cikgu penat",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-03|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Ubah lembaran kerja lama jadi borang murid",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-03|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-03|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
