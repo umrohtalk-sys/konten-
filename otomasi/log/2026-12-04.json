@@ -479,5 +479,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-04T13:27:04.127Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-04|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Thread: game kelas dalam 10 minit tanpa kod",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game tata bahasa untuk guru Bahasa Indonesia",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Nota jadi kad revisi guna Canva AI",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-04|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Game matematika seperti Angry Birds dalam sejam",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Video animasi pendek untuk cikgu yang penat",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-04|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Slide sains dari 4 jam ke 15 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-04|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Video refleksi tahun 2026 untuk guru Indonesia",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · What-if #2: Bayangkan kalau cikgu jadi aplikasi",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-04|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Latihan murid khas yang tak membosankan",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-04|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-04|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
