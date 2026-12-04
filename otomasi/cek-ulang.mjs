@@ -59,13 +59,16 @@ const urus = (s) => milik.has(norm(s.description)) || (akunKita.has(s.accountId)
 for (const s of semua) if (!milik.has(norm(s.description)) && urus(s)) milik.set(norm(s.description), `${s.scheduleAt.slice(0, 16)}Z ${akunKita.get(s.accountId)} (diedit/manual) · ${norm(s.description).slice(0, 50)}`);
 const gagal = semua.filter((s) => s.status === 'error' && urus(s));
 // lewati yang sudah punya pengganti (teks + akun sama, masih pending/success)
-const aman = new Set(semua.filter((s) => s.status !== 'error').map((s) => s.accountId + '|' + norm(s.description)));
+// kunci = akun + tujuan WA + teks + media; post tanpa teks dan tanpa media tidak pernah dianggap kembar
+const kunci = (s) => [s.accountId, s.additionalInfo?.channel?.id || '', norm(s.description), (s.medias || []).map((m) => m.url || m.thumbnail || JSON.stringify(m)).join(',')].join('|');
+const bisaKembar = (s) => norm(s.description) !== '' || (s.medias || []).length > 0;
+const aman = new Set(semua.filter((s) => s.status !== 'error' && bisaKembar(s)).map(kunci));
 
 const hasil = [];
 let urut = 0;
 for (const s of gagal) {
   const label = milik.get(norm(s.description));
-  if (aman.has(s.accountId + '|' + norm(s.description))) {
+  if (bisaKembar(s) && aman.has(kunci(s))) {
     if (!UJI) await rz('DELETE', `schedule/${s._id}`);
     hasil.push({ label, status: 'sudah-ada-pengganti' }); continue;
   }
