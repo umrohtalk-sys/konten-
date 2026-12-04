@@ -196,5 +196,23 @@
     "alasan": "WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-04T05:25:42.943Z",
+  "ringkasan": {
+   "perlu-perbaikan": 2
+  },
+  "hasil": [
+   {
+    "label": "2026-12-01T10:31Z WA (diedit/manual) · Idea kelas jadi app, tanpa koding. Prompt Generato",
+    "status": "perlu-perbaikan",
+    "alasan": "WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi"
+   },
+   {
+    "label": "2026-12-01T10:33Z WA (diedit/manual) · Topik pelajaran jadi game, 35 templat. Prompt Gene",
+    "status": "perlu-perbaikan",
+    "alasan": "WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi"
+   }
+  ]
  }
 ]
