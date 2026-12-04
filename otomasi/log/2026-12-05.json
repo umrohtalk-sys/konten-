@@ -116,5 +116,97 @@
     "id": null
    }
   ]
+ },
+ {
+  "jalan": "2026-12-04T23:25:46.877Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-05|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game teka gambar untuk anak siap dalam 5 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Game adu cepat jawab berkelompok untuk murid PAUD",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Ubah soalan lama jadi modul latihan tubi",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-05|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Simulasi sains yang rapi untuk pendidikan khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Thread: cikgu Johor dan Selangor, hari kerja beza",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-05|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Vietnam gaji cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-05|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Lembar kerja Inggris jadi game, jujur",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Escape room untuk anak main di telefon",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-05|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game lumba jawab berkumpulan dengan ChatGPT",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-05|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-05|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
