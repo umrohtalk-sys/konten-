@@ -55,7 +55,8 @@ for (let p = 1; p <= 50; p++) {
 const akunKita = new Map(Object.entries(CFG.threads).filter(([, a]) => a.aktif).map(([n, a]) => [a.accountId, n]));
 akunKita.set(CFG.whatsapp.accountId, 'WA');
 const mulai = new Date(Date.parse(`${J.periode[0]}T00:00:00+07:00`)).toISOString();
-const urus = (s) => milik.has(norm(s.description)) || (akunKita.has(s.accountId) && s.scheduleAt >= mulai);
+// hanya akun kita; teks kosong tidak pernah dipakai untuk mencocokkan (bisa cocok dengan akun lain)
+const urus = (s) => akunKita.has(s.accountId) && ((norm(s.description) !== '' && milik.has(norm(s.description))) || s.scheduleAt >= mulai);
 for (const s of semua) if (!milik.has(norm(s.description)) && urus(s)) milik.set(norm(s.description), `${s.scheduleAt.slice(0, 16)}Z ${akunKita.get(s.accountId)} (diedit/manual) · ${norm(s.description).slice(0, 50)}`);
 const gagal = semua.filter((s) => s.status === 'error' && urus(s));
 // lewati yang sudah punya pengganti (teks + akun sama, masih pending/success)
@@ -104,7 +105,7 @@ if (!UJI && hasil.length) {
   lama.push({ jalan: new Date().toISOString(), ringkasan: ring, hasil });
   fs.writeFileSync(logF, JSON.stringify(lama.slice(-200), null, 1));
 }
-const jadwalKita = semua.filter((s) => milik.has(norm(s.description)));
+const jadwalKita = semua.filter((s) => urus(s) && milik.has(norm(s.description)));
 const hitung = jadwalKita.reduce((m, s) => ((m[s.status] = (m[s.status] || 0) + 1), m), {});
 console.log(`=== Cek ulang ${new Date().toISOString()} ${UJI ? '(UJI)' : ''} ===`);
 console.log('Post dari jadwal di Repliz:', JSON.stringify(hitung));
