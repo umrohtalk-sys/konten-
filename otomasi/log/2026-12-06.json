@@ -300,5 +300,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-06T10:25:41.208Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-06|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Infografik peta minda dari buku teks Sains",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Kerangka game kuis sejarah untuk kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Eksperimen nota kuliah jadi peta minda",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-06|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Formulir masukan murid TPQ dalam 15 menit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Cuti tahun baru tak semestinya cuti sepenuhnya untuk cikgu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-06|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Carousel kelas agama siap 15 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-06|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Video animasi edukasi tanpa naskah dulu",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Game sejarah kejatuhan Melaka untuk kuliah",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-06|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Simulasi graviti siap dalam 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-06|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-06|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
