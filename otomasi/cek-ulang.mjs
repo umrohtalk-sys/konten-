@@ -65,6 +65,10 @@ const kunci = (s) => [s.accountId, s.additionalInfo?.channel?.id || '', norm(s.d
 const bisaKembar = (s) => norm(s.description) !== '' || (s.medias || []).length > 0;
 const aman = new Set(semua.filter((s) => s.status !== 'error' && bisaKembar(s)).map(kunci));
 
+// akun yang terputus di Repliz: post-nya tidak diulang dulu (pasti gagal); diulang otomatis setelah disambung lagi
+const akunR = await rz('GET', 'account?page=1&limit=100');
+const putus = new Set((akunR.ok ? akunR.data?.docs || [] : []).filter((a) => a.isConnected === false).map((a) => a._id));
+
 const hasil = [];
 let urut = 0;
 for (const s of gagal) {
@@ -72,6 +76,9 @@ for (const s of gagal) {
   if (bisaKembar(s) && aman.has(kunci(s))) {
     if (!UJI) await rz('DELETE', `schedule/${s._id}`);
     hasil.push({ label, status: 'sudah-ada-pengganti' }); continue;
+  }
+  if (putus.has(s.accountId)) {
+    hasil.push({ label, status: 'akun-terputus', alasan: `sambungkan ulang akun ${s.account?.username || s.accountId} di Repliz (${(s.errorMessage || '').slice(0, 80)})` }); continue;
   }
   // WA tanpa tujuan (channel/grup kosong) tidak akan pernah berhasil walau diulang: laporkan saja
   if (s.accountId === CFG.whatsapp.accountId && !s.additionalInfo?.channel?.id) {
