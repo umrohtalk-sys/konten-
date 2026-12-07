@@ -438,5 +438,34 @@
     "at": "2026-12-06T23:30:31.000Z"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-07T05:25:33.290Z",
+  "ringkasan": {
+   "perlu-perbaikan": 2,
+   "akun-terputus": 2
+  },
+  "hasil": [
+   {
+    "label": "2026-12-01T10:31Z WA (diedit/manual) · Idea kelas jadi app, tanpa koding. Prompt Generato",
+    "status": "perlu-perbaikan",
+    "alasan": "WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi"
+   },
+   {
+    "label": "2026-12-01T10:33Z WA (diedit/manual) · Topik pelajaran jadi game, 35 templat. Prompt Gene",
+    "status": "perlu-perbaikan",
+    "alasan": "WA tanpa grup/channel tujuan; pilih tujuan di Repliz lalu jadwalkan lagi"
+   },
+   {
+    "label": "2026-12-06T23:30Z @edugamelabs.id (diedit/manual) · Saya guru yang kecanduan bikin aplikasi belajar se",
+    "status": "akun-terputus",
+    "alasan": "sambungkan ulang akun edugamelabs.id di Repliz (Error validating access token: The session has been invalidated because the user)"
+   },
+   {
+    "label": "2026-12-07T05:00Z @edugamelabs.id (diedit/manual) · BELAJAR GEMINI NEON UNTUK GURU STEP BY STEP Episod",
+    "status": "akun-terputus",
+    "alasan": "sambungkan ulang akun edugamelabs.id di Repliz (Error validating access token: The session has been invalidated because the user)"
+   }
+  ]
  }
 ]
