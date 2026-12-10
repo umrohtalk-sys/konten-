@@ -392,5 +392,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-10T13:25:51.802Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-10|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game kuiz kelas dalam 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Eksperimen teka-teki silang jadi game",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Lembaran kerja jadi RPH dalam Canva AI",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Dua tip AI untuk bahan murid berkebutuhan khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · Kenapa cikgu cepat penat",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Soalan Angry Birds untuk kelas KAFA",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Escape room untuk guru pendidikan khusus",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Game escape room untuk anak di rumah",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-10|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Game kuiz kelas siap dalam 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-10|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-10|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
