@@ -392,5 +392,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-11T13:25:40.435Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-11|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · RPH siap dalam 10 minit guna ChatGPT",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Khusus guru PJOK: app belajar di HP",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Game teka gambar untuk murid darjah 1 hingga 3",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Kenapa video AI berantakan, ini penyebabnya",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · What-if #9: Apa jadi kalau murid boleh pilih cikgu sendiri?",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Thread: Malaysia vs Jepun saiz kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Kartu belajar kosakata dalam lima menit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Soalan lama jadi slaid pengajaran",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-11|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Simulasi sains darjah 5 dari nota sendiri",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-11|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-11|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
