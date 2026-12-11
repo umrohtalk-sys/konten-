@@ -1,0 +1,72 @@
+name: Cek ulang posting Repliz
+
+# 06:25, 12:25, 17:25, 20:25 WIB (= 23:25, 05:25, 10:25, 13:25 UTC)
+on:
+  schedule:
+    - cron: '25 23,5,10,13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cek-ulang
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Periode jadwal masih berjalan?
+        id: periode
+        run: |
+          hari_ini=$(TZ=Asia/Jakarta date +%F)
+          if [[ "$hari_ini" > "2026-12-31" ]]; then
+            echo "Periode jadwal sudah selesai ($hari_ini WIB). Tidak ada yang dijalankan."
+            echo "jalan=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "jalan=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.periode.outputs.jalan == '1'
+
+      - uses: actions/setup-node@v4
+        if: steps.periode.outputs.jalan == '1'
+        with:
+          node-version: '20'
+
+      - name: Siapkan kunci Repliz
+        if: steps.periode.outputs.jalan == '1'
+        env:
+          RAHASIA: ${{ secrets.REPLIZ_AUTH }}
+        run: |
+          # Secret boleh berisi "Basic xxxxx" atau langsung "AccessKey:SecretKey".
+          if [ -z "$RAHASIA" ]; then echo "::error::Secret REPLIZ_AUTH belum diisi"; exit 1; fi
+          if [[ "$RAHASIA" == Basic\ * ]]; then nilai="$RAHASIA"; else nilai="Basic $(printf '%s' "$RAHASIA" | base64 -w0)"; fi
+          echo "::add-mask::$nilai"
+          echo "REPLIZ_AUTH=$nilai" >> "$GITHUB_ENV"
+
+      # @bidanvirdaa tetap nonaktif di otomasi/config.json; skrip tidak menyentuh template 06:19.
+      - name: Cek ulang post gagal
+        if: steps.periode.outputs.jalan == '1'
+        run: node otomasi/cek-ulang.mjs || (echo "Ada yang gagal-ulang, coba lagi 60 detik" && sleep 60 && node otomasi/cek-ulang.mjs)
+
+      - name: Posting harian (isi yang terlewat)
+        if: steps.periode.outputs.jalan == '1'
+        run: |
+          node otomasi/posting-harian.mjs > harian.txt; kode=$?
+          grep -vE '^lewati' harian.txt || true
+          rm -f harian.txt
+          exit $kode
+
+      - name: Simpan status
+        if: steps.periode.outputs.jalan == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/status.json otomasi/log
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; exit 0; fi
+          git commit -m "Cek ulang $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M') WIB"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
