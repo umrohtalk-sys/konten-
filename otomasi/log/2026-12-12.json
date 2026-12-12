@@ -208,5 +208,97 @@
     "alasan": "sudah tercatat di status.json"
    }
   ]
+ },
+ {
+  "jalan": "2026-12-12T05:27:23.438Z",
+  "ringkasan": {
+   "lewati": 14
+  },
+  "hasil": [
+   {
+    "key": "2026-12-12|06:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 06:00 WIB · Game lumba jawab berkumpulan siap dalam 10 minit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|06:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 06:00 WIB · Ular tangga sejarah Indonesia untuk kuis kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|06:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 06:00 WIB · Cara saya bina game Gemi Tangram dengan AI (thread)",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|06:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 06:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-12|12:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 12:00 WIB · Catatan ringkas dari buku teks dalam 10 menit",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|12:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 12:00 WIB · RPH tiap malam sampai subuh? Ringankan",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|12:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 12:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-12|12:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 12:00 WIB · Game teka gambar dari minggu pertama mengajar",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|17:00|threads|@bidanvirdaa",
+    "label": "@bidanvirdaa 17:00",
+    "status": "lewati",
+    "alasan": "akun nonaktif di config.json"
+   },
+   {
+    "key": "2026-12-12|17:00|threads|@edugamelabs.id",
+    "label": "@edugamelabs.id 17:00 WIB · Ubah catatan kursus jadi game kuis kelas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|17:00|threads|@auzanhasfi",
+    "label": "@auzanhasfi 17:00 WIB · Latihan ejaan interaktif untuk kelas PJ",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "2026-12-12|17:00|threads|@auzan_hasfi",
+    "label": "@auzan_hasfi 17:00 WIB · Infografik peta minda untuk murid khas",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-12|ms",
+    "label": "WA Edugame labs 🇲🇾",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   },
+   {
+    "key": "wa|2026-12-12|id",
+    "label": "WA Edugame labs id 🇲🇨",
+    "status": "lewati",
+    "alasan": "sudah tercatat di status.json"
+   }
+  ]
  }
 ]
